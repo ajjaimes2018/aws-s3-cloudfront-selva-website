@@ -154,6 +154,10 @@ public S3 access remained restricted.
 Actual costs depend on AWS pricing, requests,
 storage, data transfer, and enabled features.
 
+## Resource Cleanup
+
+After validating HTTPS delivery, I disabled and deleted the CloudFront distribution and removed the S3 bucket and its stored object versions to avoid ongoing development costs. The website source code and deployment evidence remain in this repository for future SELVA development.
+
 ## Skills Demonstrated
 
 - AWS Cloud Architecture
@@ -184,6 +188,6 @@ Abel Jaimes
 
 Computer Science | Cloud Computing | AWS Solutions Architecture
 
-AWS Certified Solutions Architect – Associate (In Progress)
+Preparing for the AWS Certified Solutions Architect – Associate exam
 
 AWS Portfolio Project 02
